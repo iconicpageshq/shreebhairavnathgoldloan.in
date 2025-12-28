@@ -1,0 +1,31 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+}
+
+/* Project color variables (hex as requested) */
+:root {
+    --color-white: #ffffff;
+    --color-primary: #0077ff; /* blue */
+    --color-primary-600: #0063e6;
+    --color-primary-700: #004bb3;
+    --color-primary-50: #eaf4ff;
+    --color-neutral: #3b3a38;  /* gray */
+}
+
+/* Minimal helper classes (use alongside Tailwind utilities) */
+.bg-primary { background-color: var(--color-primary) !important; }
+.text-primary { color: var(--color-primary) !important; }
+.border-primary { border-color: var(--color-primary) !important; }
+.bg-neutral { background-color: var(--color-neutral) !important; }
+.text-neutral { color: var(--color-neutral) !important; }
+.btn-primary { background-color: var(--color-primary); color: var(--color-white); padding: .5rem 1rem; border-radius: .5rem; display: inline-block; }
+.btn-primary:hover { background-color: var(--color-primary-600); }
+

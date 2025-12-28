@@ -1,0 +1,136 @@
+# Laravel
+/.phpunit.cache
+/node_modules
+/public/build
+/public/hot
+/public/storage
+/storage/*.key
+/storage/pail
+/vendor
+.env
+.env.backup
+.env.production
+.env.*.local
+.phpactor.json
+.phpunit.result.cache
+Homestead.json
+Homestead.yaml
+npm-debug.log
+yarn-error.log
+/auth.json
+/.fleet
+/.idea
+/.nova
+/.vscode
+/.zed
+
+# Laravel Framework
+/bootstrap/cache/*
+!/bootstrap/cache/.gitignore
+/storage/app/*
+!/storage/app/.gitignore
+!/storage/app/public
+/storage/app/public/*
+!/storage/app/public/.gitignore
+/storage/framework/cache/*
+!/storage/framework/cache/.gitignore
+/storage/framework/sessions/*
+!/storage/framework/sessions/.gitignore
+/storage/framework/testing/*
+!/storage/framework/testing/.gitignore
+/storage/framework/views/*
+!/storage/framework/views/.gitignore
+/storage/logs/*
+!/storage/logs/.gitignore
+
+# Uploaded Files (Customer photos, KYC documents, Ornament photos)
+/storage/app/public/customers/*
+!/storage/app/public/customers/.gitignore
+/storage/app/public/ornaments/*
+!/storage/app/public/ornaments/.gitignore
+/storage/app/public/kyc/*
+!/storage/app/public/kyc/.gitignore
+/public/storage/customers/*
+!/public/storage/customers/.gitignore
+/public/storage/ornaments/*
+!/public/storage/ornaments/.gitignore
+
+# Database
+*.sqlite
+*.sqlite-journal
+*.db
+/database/*.sqlite
+/database/*.sqlite-journal
+
+# IDE & Editors
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+*.sublime-project
+*.sublime-workspace
+.project
+.classpath
+.settings/
+
+# OS Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Composer
+/vendor/
+composer.phar
+composer.lock
+
+# NPM
+/node_modules/
+package-lock.json
+yarn.lock
+
+# Build & Compiled
+/public/build/
+/public/hot
+/public/mix-manifest.json
+/public/.htaccess
+
+# Testing
+.phpunit.cache/
+.phpunit.result.cache
+coverage/
+.nyc_output/
+
+# Logs
+*.log
+logs/
+*.log.*
+
+# Temporary files
+*.tmp
+*.temp
+*.cache
+.cache/
+
+# Backup files
+*.bak
+*.backup
+*.old
+*~
+
+# Archive files (if you don't want to commit zip files)
+*.zip
+*.tar
+*.tar.gz
+*.rar
+
+# Laravel specific
+/storage/app/private/*
+!/storage/app/private/.gitignore
